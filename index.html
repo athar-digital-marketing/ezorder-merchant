@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>إيزي أوردر تاجر</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">
+    <img src="assets/logo.png" alt="">
+    <div><span class="t1">إيزي أوردر</span> <span class="t2">تاجر</span></div>
+  </div>
+  <p class="sub">سجّل محلك واستقبل طلبات العملاء في مدينتك.</p>
+
+  <div class="tabs">
+    <button id="tabLogin" class="on" type="button">دخول</button>
+    <button id="tabRegister" type="button">تسجيل محل جديد</button>
+  </div>
+
+  <!-- دخول -->
+  <form id="loginForm" class="card" autocomplete="on">
+    <label for="lphone">رقم الموبايل</label>
+    <input id="lphone" type="tel" inputmode="numeric" placeholder="01xxxxxxxxx" dir="ltr" required>
+    <label for="lpass">كلمة السر</label>
+    <input id="lpass" type="password" dir="ltr" required>
+    <button class="btn" type="submit">دخول</button>
+    <button class="btn link" type="button" id="forgot">نسيت كلمة السر؟</button>
+    <div class="msg" id="loginMsg"></div>
+  </form>
+
+  <!-- تسجيل -->
+  <form id="regForm" class="card hide" autocomplete="on">
+    <label for="rshop">اسم المحل</label>
+    <input id="rshop" required>
+    <label for="rname">اسم صاحب المحل</label>
+    <input id="rname" required>
+    <div class="row">
+      <div>
+        <label for="rphone">رقم الموبايل</label>
+        <input id="rphone" type="tel" inputmode="numeric" placeholder="01xxxxxxxxx" dir="ltr" required>
+      </div>
+      <div>
+        <label for="rcontact">رقم تاني (اختياري)</label>
+        <input id="rcontact" type="tel" inputmode="numeric" dir="ltr">
+      </div>
+    </div>
+    <label for="remail">الإيميل (اختياري)</label>
+    <input id="remail" type="email" dir="ltr">
+    <div class="row">
+      <div>
+        <label for="rgov">المحافظة</label>
+        <select id="rgov" required><option value="">اختار</option></select>
+      </div>
+      <div>
+        <label for="rcity">المدينة</label>
+        <select id="rcity" required><option value="">اختار المحافظة الأول</option></select>
+      </div>
+    </div>
+    <label for="rpass">كلمة السر</label>
+    <input id="rpass" type="password" dir="ltr" required minlength="6">
+    <label for="rpass2">تأكيد كلمة السر</label>
+    <input id="rpass2" type="password" dir="ltr" required minlength="6">
+    <label style="display:flex;gap:8px;align-items:center;margin-top:14px;font-weight:600">
+      <input type="checkbox" id="rconsent" style="width:auto"> أوافق على الشروط وسياسة الخصوصية
+    </label>
+    <button class="btn orange" type="submit">تسجيل المحل</button>
+    <div class="msg" id="regMsg"></div>
+  </form>
+</div>
+<script src="config.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
