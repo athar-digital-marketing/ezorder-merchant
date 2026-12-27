@@ -56,10 +56,6 @@ function initIndex() {
   tabLogin.onclick = () => setTab(true);
   tabRegister.onclick = () => setTab(false);
 
-  $('forgot').onclick = () => {
-    showMsg($('loginMsg'), 'كلّم إدارة إيزي أوردر وهما هيساعدوك ترجّع حسابك وتحدد كلمة سر جديدة.', true);
-  };
-
   loginForm.onsubmit = async (e) => {
     e.preventDefault();
     const msg = $('loginMsg');
