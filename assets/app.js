@@ -47,16 +47,6 @@ function initIndex() {
   const tabLogin = $('tabLogin');
   const tabRegister = $('tabRegister');
 
-  const support = $('support');
-  if (support) {
-    const wa = (CFG.SUPPORT_WHATSAPP || '').replace(/[^0-9]/g, '');
-    support.href = wa
-      ? 'https://wa.me/' + wa + '?text=' + encodeURIComponent('مرحبًا، محتاج مساعدة في حساب التاجر على إيزي أوردر')
-      : '#';
-    support.target = '_blank';
-    support.rel = 'noopener';
-  }
-
   const setTab = (login) => {
     tabLogin.classList.toggle('on', login);
     tabRegister.classList.toggle('on', !login);

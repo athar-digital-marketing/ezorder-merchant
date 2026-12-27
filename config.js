@@ -6,7 +6,6 @@ window.EZ_CONFIG = {
   API_BASE: (location.hostname === '127.0.0.1' || location.hostname === 'localhost')
     ? 'http://127.0.0.1:8191/api'
     : '/api',
-  SUPPORT_WHATSAPP: '201144206511',
   SITE_AR: 'إيزي أوردر تاجر',
   SITE_EN: 'EZ Order Merchant',
   SUPPORT_NOTE: 'لو محتاج مساعدة كلّم إدارة إيزي أوردر.'
