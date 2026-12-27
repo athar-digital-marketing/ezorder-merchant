@@ -47,6 +47,16 @@ function initIndex() {
   const tabLogin = $('tabLogin');
   const tabRegister = $('tabRegister');
 
+  const support = $('support');
+  if (support) {
+    const wa = (CFG.SUPPORT_WHATSAPP || '').replace(/[^0-9]/g, '');
+    support.href = wa
+      ? 'https://wa.me/' + wa + '?text=' + encodeURIComponent('مرحبًا، محتاج مساعدة في حساب التاجر على إيزي أوردر')
+      : '#';
+    support.target = '_blank';
+    support.rel = 'noopener';
+  }
+
   const setTab = (login) => {
     tabLogin.classList.toggle('on', login);
     tabRegister.classList.toggle('on', !login);
@@ -69,7 +79,7 @@ function initIndex() {
       const r = await api('/login', { method: 'POST', body: { phone, password } });
       if (!r.token) throw new Error('تعذر الدخول');
       const role = (r.user && r.user.role) || '';
-      if (role && role !== 'merchant' && role !== 'shop' && role !== 'admin') {
+      if (role && role !== 'shop' && role !== 'admin') {
         throw new Error('الحساب ده مش حساب تاجر');
       }
       localStorage.setItem(TOKEN_KEY, r.token);
@@ -122,7 +132,7 @@ function initIndex() {
     try {
       const body = {
         consent: true,
-        role: 'merchant',
+        role: 'shop',
         name,
         phone,
         password,

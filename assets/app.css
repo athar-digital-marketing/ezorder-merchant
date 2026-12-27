@@ -33,7 +33,7 @@ input:focus,select:focus{outline:none;border-color:var(--navy)}
 .top{display:flex;align-items:center;justify-content:space-between;background:#fff;padding:12px 16px;box-shadow:0 2px 10px rgba(12,60,143,.06);position:sticky;top:0;z-index:5}
 .top .name{font-weight:800;color:var(--navy);font-size:15px}
 .top button{border:0;background:transparent;color:var(--muted);font-family:inherit;font-size:13px;cursor:pointer}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-bottom:14px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
 .stat{background:#fff;border-radius:16px;padding:14px}
 .stat .k{font-size:12px;color:var(--muted)}
 .stat .v{font-size:20px;font-weight:800;color:var(--navy);margin-top:4px}
